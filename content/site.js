@@ -100,8 +100,9 @@ window.LAB = {
   toolsHub: 'https://juliets-lab.github.io/interpreting-tools/',
   toolsRepo: 'https://github.com/juliets-lab/interpreting-tools',
 
-  /* ---------- 언론 · 인터뷰 (About 페이지) ---------- */
+  /* ---------- 언론 보도 (About 페이지) — 최신 기사를 맨 위에 ---------- */
   media: [
+    { date: '2026-11-16', outlet: '재팬코리아데일리', title: '[한일 교류 리포터] 일본어로 가까워지는 한국과 일본, 대학생 번역대회 현장', note: 'AI 시대의 일본어 통번역 특강', url: 'https://www.jk-daily.co.kr/news/articleView.html?idxno=41852' },
     { date: '2026-10-30', outlet: 'CEO저널', title: '이주리애 이화여대 통역번역대학원 교수 [세상 읽기]', url: 'https://www.ceojhn.com/news/articleView.html?idxno=10375' }
   ],
 
