@@ -100,6 +100,11 @@ window.LAB = {
   toolsHub: 'https://juliets-lab.github.io/interpreting-tools/',
   toolsRepo: 'https://github.com/juliets-lab/interpreting-tools',
 
+  /* ---------- 언론 · 인터뷰 (About 페이지) ---------- */
+  media: [
+    { date: '2026-10-30', outlet: 'CEO저널', title: '이주리애 이화여대 통역번역대학원 교수 [세상 읽기]', url: 'https://www.ceojhn.com/news/articleView.html?idxno=10375' }
+  ],
+
   /* ---------- 강연 (Lectures) ---------- */
   lectures: [
     { date: '2026-12-03', host: '사이버한국외국어대학교 초청 강연', title: '생성형 AI 시대의 외국어·통번역 교육 — 수업준비, 피드백/평가, 자기주도 연습의 실제', material: '', upcoming: true }

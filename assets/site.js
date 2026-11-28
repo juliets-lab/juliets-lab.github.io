@@ -103,6 +103,11 @@
       return '<li><span class="muted small" style="display:inline-block;min-width:104px">'+esc(n.date)+'</span>'+(n.upcoming?'<span class="badge">예정</span>':'')+esc(n.text)+'</li>';
     }).join('')+'</ul>';
   };
+  window.renderMedia = function(el){
+    el.innerHTML = '<ul class="list">'+(L.media||[]).map(function(m){
+      return '<li><div class="muted small">'+esc(m.date)+' · '+esc(m.outlet)+'</div><a class="pub" href="'+esc(m.url)+'" target="_blank" rel="noopener"><span class="t">'+esc(m.title)+'</span></a></li>';
+    }).join('')+'</ul>';
+  };
   window.renderLectures = function(el){
     el.innerHTML = '<ul class="list">'+(L.lectures||[]).map(function(l){
       return '<li><div class="muted small">'+esc(l.date)+' · '+esc(l.host)+(l.upcoming?' <span class="badge">예정</span>':'')+'</div>'+
