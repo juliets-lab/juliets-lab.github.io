@@ -105,7 +105,7 @@
   };
   window.renderMedia = function(el){
     el.innerHTML = '<ul class="list">'+(L.media||[]).map(function(m){
-      return '<li><div class="muted small">'+esc(m.date)+' · '+esc(m.outlet)+'</div><a class="pub" href="'+esc(m.url)+'" target="_blank" rel="noopener"><span class="t">'+esc(m.title)+'</span></a></li>';
+      return '<li><div class="muted small">'+esc(m.date)+' · '+esc(m.outlet)+'</div><a class="pub" href="'+esc(m.url)+'" target="_blank" rel="noopener"><span class="t">'+esc(m.title)+'</span></a>'+(m.note?'<div class="muted small">'+esc(m.note)+'</div>':'')+'</li>';
     }).join('')+'</ul>';
   };
   window.renderLectures = function(el){

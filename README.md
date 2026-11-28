@@ -13,7 +13,7 @@
 | 논문 | `content/site.js` | `publications:` |
 | 특허·소프트웨어 | `content/site.js` | `patents:`, `software:` |
 | AI 도구 목록 | `content/site.js` | `tools:` |
-| 언론·인터뷰 기사 | `content/site.js` | `media:` |
+| 언론 보도 | `content/site.js` | `media:` |
 | 소개·TalkTrack 설명 | `about.html`, `talktrack.html` | 본문 문장 |
 
 GitHub 웹에서 파일을 연 뒤 연필(Edit) 버튼으로 고치고 **Commit changes**를 누르면 1–2분 뒤 사이트에 반영됩니다.
