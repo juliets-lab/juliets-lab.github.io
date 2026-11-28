@@ -83,7 +83,7 @@ window.LAB = {
      status: Prototype / Experimental / Beta / 준비 중 */
   tools: [
     { name: '순차통역 자습', cat: 'Interpreter Training', url: 'https://juliets-lab.github.io/interpreting-tools/consecutive.html', status: 'Prototype', ver: '2026-11-27', since: '2026-11',
-      desc: '음성 파일이나 붙여 넣은 원문(TTS)을 구간별로 듣고 통역합니다. 포즈·필러·반복을 표시하고 AI 내용 피드백과 오토 포스트에디팅을 제공합니다.' },
+      desc: '음성 파일이나 붙여 넣은 원문(TTS)을 구간별로 듣고 통역합니다. 포즈·필러·반복을 표시하고 AI 내용 피드백을 제공합니다.' },
     { name: '동시통역 자습', cat: 'Interpreter Training', url: 'https://juliets-lab.github.io/interpreting-tools/simultaneous.html', status: 'Prototype', ver: '2026-11-27', since: '2026-11',
       desc: '원음을 들으며 동시통역하고 녹음합니다. 실시간 전사, 원문·통역 정렬, 포즈 분석, AI 피드백을 제공합니다.' },
     { name: '문장구역 자습', cat: 'Sight Translation', url: 'https://juliets-lab.github.io/interpreting-tools/sight.html', status: 'Prototype', ver: '2026-11-27', since: '2026-11',
