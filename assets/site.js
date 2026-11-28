@@ -88,7 +88,7 @@
       return '<div class="card tool"><div class="cat">'+esc(t.cat)+'</div><h3 style="margin-top:4px">'+esc(t.name)+'</h3>'+
         '<div><span class="badge '+(ready?'proto':'wait')+'">'+esc(t.status)+'</span>'+(t.pcOnly?'<span class="badge wait">PC 전용</span>':'')+'</div>'+
         '<p class="small">'+esc(t.desc)+'</p>'+
-        (ready?'<div class="meta">버전 '+esc(t.ver)+' · 최초 개발 '+esc(t.since)+'</div>':'')+
+        (ready?'<div class="meta">버전 '+esc(t.ver)+'</div>':'')+
         '<div class="go" style="margin-top:auto;padding-top:14px">'+(ready?'<a class="btn dark" href="'+esc(t.url)+'">체험하기 →</a>':'<span class="btn disabled">준비 중</span>')+'</div></div>';
     }).join('')+'</div>';
   };
