@@ -36,7 +36,7 @@
     return '<li class="pub"><div class="t">'+esc(p.title)+'</div>'+
       '<div class="v">'+[esc(p.authors), p.year?esc(p.year):'', esc(p.venue)].filter(Boolean).join(' · ')+doiLink(p)+'</div>'+
       (p.note?'<div class="v">'+esc(p.note)+'</div>':'')+
-      '<div style="margin-top:6px">'+(p.role?'<span class="badge">'+esc(p.role)+'</span>':'')+
+      '<div style="margin-top:6px">'+
       (p.talktrack?'<span class="badge tt">TalkTrack</span>':'')+
       (p.topic?'<span class="badge wait">'+esc(p.topic)+'</span>':'')+
       '</div></li>';
