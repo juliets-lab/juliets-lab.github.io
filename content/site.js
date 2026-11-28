@@ -50,7 +50,7 @@ window.LAB = {
     { year: 2024, authors: '이주리애', title: 'How Are Conference Interpreters Using Technology Before, During, and After Interpreting? An Analysis of Korea\'s Case', venue: '', topic: '통번역사의 기술 활용', check: true },
     { year: 2024, authors: '이주리애', title: 'What do interpreters expect of digital literacy training?: A case of the Korean Association of Translators and Interpreters', venue: '', topic: '통번역사의 기술 활용', check: true },
     { year: 2024, authors: '이주리애', title: '통번역 학습자를 위한 기술 교육 사례 연구', venue: '', topic: '통번역사의 기술 활용', check: true },
-    { year: 2024, authors: '이주리애', title: 'The Routledge Handbook of Korean Interpreting, 25장 (pp. 387–412)', venue: 'Routledge', topic: '저술', note: '음성의 실시간 문자 전사를 동시통역 보조 도구로 활용하는 방안', check: true },
+    { year: 2024, authors: 'Lee, J.', title: 'Exploring the possibility of using speech-to-text transcription as a tool for interpreting', venue: 'The Routledge Handbook of Korean Interpreting, pp. 387–412', topic: '저술' },
     { year: 2022, authors: '이주리애', title: '순차통역 보조 툴로서 자동음성인식 사용성의 사례 연구', venue: '인문사회21, 13(4)', doi: '10.22143/HSS21.13.4.66', topic: 'ASR의 통역 활용', check: true },
     { year: 2022, authors: '이주리애', title: '음성인식을 활용한 문장구역 과제 및 분석: 클로바노트의 이용과 유창성을 중심으로', venue: '日本語教育, 101', topic: 'ASR의 통역 활용', check: true },
     { year: 2022, authors: '이주리애', title: '디지털 환경 변화에 따른 통역 교육 ― 자동음성인식 활용을 중심으로 ―', venue: '', topic: 'ASR의 통역 활용', check: true },
