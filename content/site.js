@@ -88,7 +88,7 @@ window.LAB = {
       desc: '원음을 들으며 동시통역하고 녹음합니다. 실시간 전사, 원문·통역 정렬, 포즈 분석, AI 피드백을 제공합니다.' },
     { name: '문장구역 자습', cat: 'Sight Translation', url: 'https://juliets-lab.github.io/interpreting-tools/sight.html', status: 'Prototype', ver: '2026-11-27', since: '2026-11',
       desc: '원문이 자동으로 스크롤되거나 차례로 나타나는 화면에서 문장구역을 연습합니다. 속도 조절과 준비 시간을 설정할 수 있습니다.' },
-    { name: '쉐도잉', cat: 'Shadowing', url: 'https://juliets-lab.github.io/interpreting-tools/shadowing.html', status: 'Prototype', ver: '2026-11-27', since: '2026-11',
+    { name: '쉐도잉', cat: 'Shadowing', status: '준비 중',
       desc: '원음을 따라 말하고, 원음과 내 발화의 억양(음높이) 곡선을 비교하며 빠뜨린 곳을 확인합니다.' },
     { name: '실시간 전사기', cat: 'Live Interpreting', url: 'https://juliets-lab.github.io/interpreting-tools/live-transcriber.html', status: 'Prototype', ver: '2026-11-26', since: '2026-11', pcOnly: true,
       desc: '원음을 실시간으로 받아 적고 숫자·고유명사·용어를 강조합니다. 핵심어만 보기와 번역어 병기를 지원합니다. PC의 Chrome·Edge용입니다.' },
