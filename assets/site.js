@@ -39,7 +39,7 @@
       '<div style="margin-top:6px">'+(p.role?'<span class="badge">'+esc(p.role)+'</span>':'')+
       (p.talktrack?'<span class="badge tt">TalkTrack</span>':'')+
       (p.topic?'<span class="badge wait">'+esc(p.topic)+'</span>':'')+
-      (p.check?'<span class="badge check">서지 정보 보완 중</span>':'')+'</div></li>';
+      '</div></li>';
   }
   window.renderPubs = function(el, opt){
     opt = opt || {};

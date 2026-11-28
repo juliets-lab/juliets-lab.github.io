@@ -38,7 +38,7 @@ window.LAB = {
 
   /* ---------- 논문 (Publications) ----------
      role: 주저자 / 교신저자 / 공동저자 / 단독
-     doi가 확인된 것만 doi를 넣습니다. 서지 확인이 끝나지 않은 항목은 check: true */
+     doi가 확인된 것만 doi를 넣습니다.  */
   publications: [
     { year: 2026, authors: 'Lee, J.', title: 'Human-in-the-Loop AI Feedback in Interpreter Training: An ASR-Based Platform Analysis of Instructor Annotations, Comment Functions, and System Constraints', venue: 'Applied Sciences, 16(14), 7086', doi: '10.3390/app16147086', topic: 'AI 피드백·평가', talktrack: true },
     { year: 2026, authors: 'Kang, H., et al.', title: 'Speech-Adaptive Detection of Unnatural Intra-Sentential Pauses Using Contextual Anomaly Modeling for Interpreter Training', venue: 'Applied Sciences, 16(7), 3492', doi: '10.3390/app16073492', topic: '비유창성 검출', talktrack: true, role: '교신저자' },
@@ -54,8 +54,8 @@ window.LAB = {
     { year: 2022, authors: '이주리애', title: '순차통역 보조 툴로서 자동음성인식 사용성의 사례 연구', venue: '인문사회21, 13(4)', doi: '10.22143/HSS21.13.4.66', topic: 'ASR의 통역 활용', check: true },
     { year: 2022, authors: '이주리애', title: '음성인식을 활용한 문장구역 과제 및 분석: 클로바노트의 이용과 유창성을 중심으로', venue: '日本語教育, 101', topic: 'ASR의 통역 활용', check: true },
     { year: 2022, authors: '이주리애', title: '디지털 환경 변화에 따른 통역 교육 ― 자동음성인식 활용을 중심으로 ―', venue: '', topic: 'ASR의 통역 활용', check: true },
-    { year: 2021, authors: '이주리애', title: '자동음성인식의 통역 활용에 관한 예비연구', venue: '', topic: 'ASR의 통역 활용', check: true },
-    { year: null, authors: '', title: '번역 교육의 효율화를 위한 웹 기반 학습 관리 플랫폼 개발: 프로토타입의 사용성을 중심으로', venue: '', topic: '교육용 소프트웨어', check: true }
+    { year: 2021, authors: '이주리애', title: '자동음성인식의 통역 활용에 관한 예비연구', venue: '인문사회21, pp. 2407–2422', topic: 'ASR의 통역 활용', check: true },
+    { year: 2022, authors: '이주리애·박혜경·오유란·손지봉·박현석·김진동', title: '번역 교육의 효율화를 위한 웹 기반 학습 관리 플랫폼 개발: 프로토타입의 사용성을 중심으로', venue: '', topic: '교육용 소프트웨어', check: true }
   ],
 
   /* ---------- 특허 (KIPRIS 발명자 검색 '이주리애', 2026-11-27 기준, 등록 건만) ---------- */
