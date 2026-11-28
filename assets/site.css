@@ -45,11 +45,11 @@ img{max-width:100%}
 .hero p.lead.ko{font-size:16px;color:#cfc8b8}
 .hero .btns{margin-top:30px;display:flex;gap:10px;flex-wrap:wrap}
 .btn{display:inline-block;padding:11px 20px;border-radius:999px;text-decoration:none;font-size:15px;border:1px solid transparent}
-.btn.gold{background:var(--accent);color:#fff}
+.btn.gold,.btn.gold:visited{background:var(--accent);color:#fff!important}
 .btn.gold:hover{background:#a77a42;color:#fff}
-.btn.line{border-color:rgba(255,255,255,.45);color:#fff}
-.btn.line:hover{background:rgba(255,255,255,.08);color:#fff}
-.btn.dark{background:var(--green);color:#fff}
+.btn.line,.btn.line:visited{background:#F8F7F3;border-color:#F8F7F3;color:#163B36!important}
+.btn.line:hover{background:#fff;color:#163B36!important}
+.btn.dark,.btn.dark:visited{background:var(--green);color:#fff!important}
 .btn.dark:hover{background:var(--green-2);color:#fff}
 .btn.ghost{border-color:var(--line);color:var(--green)}
 .btn.disabled{background:#ecebe6;color:#9a9f9b;pointer-events:none}
