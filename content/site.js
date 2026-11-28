@@ -75,8 +75,8 @@ window.LAB = {
 
   /* ---------- 소프트웨어 등록 ---------- */
   software: [
-    { name: 'TalkTrack (통역 피드백 플랫폼)', holder: '이화여자대학교 산학협력단', creators: '이주리애 및 공동연구진·참여 학생연구원', number: '', note: '한국연구재단 과제 성과. 코드는 비공개입니다.', check: true },
-    { name: '인터프리캠 (Interprecam, 화상 기반 통역 훈련 도구)', holder: '', creators: '', number: 'C-2021-002956', check: true }
+    { name: 'TalkTrack (토크트랙)', kind: '응용프로그램', number: 'C-2024-042686', date: '', change: '2025-04-23 등록사항 변경 등록 (C-2024-042686-2)', holder: '이화여자대학교 산학협력단', creators: '이주리애 및 공동연구진·참여 학생연구원', note: '한국연구재단 일반공동연구 성과. 코드는 비공개입니다.' },
+    { name: '인터프리캠 (Interprecam)', kind: '응용프로그램', number: 'C-2021-002956', date: '2021-01-19', holder: '이주리애 외 6인 (공동저작자)', made: '창작·공표 2020-12-18', note: '화상 기반 통역 훈련 도구' }
   ],
 
   /* ---------- AI 도구 (AI Tools) ----------

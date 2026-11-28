@@ -66,11 +66,15 @@
       }).join('')+'</tbody></table></div>';
   };
   window.renderSoftware = function(el){
-    el.innerHTML = '<div class="grid g2">'+(L.software||[]).map(function(s){
+    el.innerHTML = '<p class="small muted">한국저작권위원회 컴퓨터프로그램저작물 등록 기준입니다.</p><div class="grid g2">'+(L.software||[]).map(function(s){
       return '<div class="card"><h3>'+esc(s.name)+'</h3><dl class="kv small">'+
         '<dt>등록번호</dt><dd>'+(s.number?esc(s.number):'<span class="muted">확인 중</span>')+'</dd>'+
-        '<dt>권리자</dt><dd>'+(s.holder?esc(s.holder):'<span class="muted">확인 중</span>')+'</dd>'+
-        (s.creators?'<dt>창작자</dt><dd>'+esc(s.creators)+'</dd>':'')+'</dl>'+
+        (s.date?'<dt>등록일자</dt><dd>'+esc(s.date)+'</dd>':'')+
+        (s.change?'<dt>변경 등록</dt><dd>'+esc(s.change)+'</dd>':'')+
+        (s.kind?'<dt>종류</dt><dd>'+esc(s.kind)+'</dd>':'')+
+        '<dt>저작자</dt><dd>'+(s.holder?esc(s.holder):'<span class="muted">확인 중</span>')+'</dd>'+
+        (s.made?'<dt>창작·공표</dt><dd>'+esc(s.made.replace('창작·공표 ',''))+'</dd>':'')+
+        (s.creators?'<dt>개발 참여</dt><dd>'+esc(s.creators)+'</dd>':'')+'</dl>'+
         (s.note?'<p class="small muted">'+esc(s.note)+'</p>':'')+
         (s.check?'<p><span class="badge check">등록 정보 보완 중</span></p>':'')+'</div>';
     }).join('')+'</div>';
