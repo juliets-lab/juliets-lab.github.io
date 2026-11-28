@@ -26,7 +26,7 @@
     var f = document.createElement('footer'); f.className='foot';
     f.innerHTML = '<div class="wrap"><b>JULIET\'S LAB</b> — 이주리애의 개인 연구·개발 홈페이지입니다.<br>'+
       '© 2026 이주리애 (이화여자대학교 통역번역대학원) · 이 사이트의 글과 도구는 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ko" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 조건으로 공개합니다(출처 표시, 비영리, 변경 금지). 관련 특허권 등 다른 권리에는 적용되지 않습니다.<br>'+
-      '최종 업데이트 '+esc(L.updated||'')+' · <a href="https://github.com/juliets-lab" target="_blank" rel="noopener">GitHub</a> · <a href="contact.html">문의·오류 제보</a></div>';
+      '최종 업데이트 '+esc(L.updated||'')+' · <a href="contact.html">문의·오류 제보</a></div>';
     document.body.appendChild(f);
   }
 
