@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Tools — JULIET'S LAB</title>
+<meta name="description" content="통역 연습 AI 도구">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23163B36'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23F8F7F3' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+</head><body>
+<div class="phead"><div class="wrap"><p class="eyebrow">AI Tools</p><h1>AI 도구</h1><p>설치 없이 브라우저에서 바로 쓰는 통역 연습 도구</p></div></div>
+
+<main id="main"><div class="wrap">
+<p class="note"><b>Prototype</b> — 연구·개발 중인 도구로 계속 업데이트됩니다. 자동 전사·측정치와 AI 피드백은 학습을 돕는 참고 자료이니, 녹음을 직접 들으며 확인해 주세요. PC의 Chrome·Edge를 권장합니다.</p>
+<section data-render="Tools"></section>
+<section class="grid g2">
+<div class="card">
+<h3>개발 배경</h3>
+<p class="small"><b>순차통역·동시통역</b>은 약 10년간 구상해 온 통역 연습·피드백 연구, TalkTrack 공동연구, 관련 특허의 아이디어에 기반합니다. <b>실시간 전사기</b>는 국내외 유사 도구의 코드를 참고하지 않고 수업에 필요한 기능을 정리해 새로 구현했습니다. <b>문장구역·쉐도잉</b>은 기존 연구와 도구를 참고해 수업 환경에 맞게 만들었습니다. 2026년 11월, 생성형 AI(ChatGPT, Claude)를 활용해 웹 도구로 구현했습니다.</p>
+</div>
+<div class="card">
+<h3>이용 · 인용 안내</h3>
+<p class="small">교육 및 비상업적 학술연구 목적의 이용을 환영합니다. 수업·강연·연구에서 활용할 경우 개발자명, 프로그램명, 사용 버전, 주소를 밝혀 주세요. 상업적 이용과 수정본 재배포는 허용하지 않습니다(CC BY-NC-ND 4.0).</p>
+<p class="small" style="background:#f0eee6;padding:10px;border-radius:6px" id="cite">이주리애 (2026). <i>JULIET'S LAB 통역 자습 도구</i> (버전 2026-11-27) [Computer software]. https://juliets-lab.github.io/interpreting-tools/</p>
+<button class="btn ghost" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('cite').innerText).then(function(){this.textContent='복사했습니다';}.bind(this))">인용 복사</button>
+<p class="small muted">Zenodo DOI는 발급 후 표시합니다. 소스: <a href="https://github.com/juliets-lab/interpreting-tools" target="_blank" rel="noopener">GitHub</a></p>
+</div>
+</section>
+</div></main>
+<script src="content/site.js"></script>
+<script src="content/notes.js"></script>
+<script src="assets/site.js"></script>
+</body></html>
