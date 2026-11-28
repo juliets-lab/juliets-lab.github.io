@@ -34,7 +34,6 @@ img{max-width:100%}
   .nav.open{display:flex}
   .nav a{padding:10px 7px}
 }
-}
 
 /* hero */
 .hero{background:var(--green);color:#f3efe6;padding:72px 0 84px;position:relative;overflow:hidden}
