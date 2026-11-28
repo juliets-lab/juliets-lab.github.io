@@ -32,7 +32,7 @@ window.LAB = {
       items: ['CAIT를 위한 LMS 기반 자동 어노테이션 저작 도구', 'AI를 활용한 하이브리드 피드백 플랫폼', '통역사의 AI 활용과 인식'] },
     { period: '2026', title: 'AI 검출과 교수자 판단',
       items: ['발화 속도에 적응하는 부자연스러운 휴지 검출', '비유창성 어노테이션', 'Human-in-the-Loop AI 피드백'] },
-    { period: '2026', title: '생성형 AI로 직접 만드는 도구',
+    { period: '2026', title: '통역 연습 툴',
       items: ['생성형 AI(ChatGPT, Claude)를 활용해 가벼운 웹 도구로 새로 구현'], link: 'tools.html' }
   ],
 

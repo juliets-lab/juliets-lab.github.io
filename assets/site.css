@@ -97,8 +97,8 @@ td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
 /* timeline */
 .tl{position:relative;margin:0;padding:0 0 0 26px;list-style:none}
 .tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
-.tl li{position:relative;margin:0 0 28px}
-.tl li:before{content:"";position:absolute;left:-25px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--ivory);border:2px solid var(--accent)}
+.tl>li{position:relative;margin:0 0 28px}
+.tl>li:before{content:"";position:absolute;left:-25px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--ivory);border:2px solid var(--accent)}
 .tl .p{font:600 15px var(--serif);color:var(--accent)}
 .tl ul{margin:6px 0 0;padding-left:18px;color:var(--ink)}
 
