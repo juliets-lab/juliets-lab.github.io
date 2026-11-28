@@ -94,7 +94,7 @@
   };
   window.renderTimeline = function(el){
     el.innerHTML = '<ol class="tl">'+(L.timeline||[]).map(function(t){
-      return '<li><div class="p">'+esc(t.period)+'</div><h3>'+esc(t.title)+'</h3><ul>'+t.items.map(function(x){return '<li style="margin:0">'+esc(x)+'</li>';}).join('')+'</ul>'+
+      return '<li><div class="p">'+esc(t.period)+'</div><h3>'+esc(t.title)+'</h3>'+(t.items.length?'<ul>'+t.items.map(function(x){return '<li style="margin:0">'+esc(x)+'</li>';}).join('')+'</ul>':'')+
         (t.link?'<a class="small" href="'+esc(t.link)+'">자세히 보기 →</a>':'')+'</li>';
     }).join('')+'</ol>';
   };

@@ -33,7 +33,7 @@ window.LAB = {
     { period: '2026', title: 'AI 검출과 교수자 판단',
       items: ['발화 속도에 적응하는 부자연스러운 휴지 검출', '비유창성 어노테이션', 'Human-in-the-Loop AI 피드백'] },
     { period: '2026', title: '통역 연습 툴',
-      items: ['생성형 AI(ChatGPT, Claude)를 활용해 가벼운 웹 도구로 새로 구현'], link: 'tools.html' }
+      items: [], link: 'tools.html' }
   ],
 
   /* ---------- 논문 (Publications) ----------
