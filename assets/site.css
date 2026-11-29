@@ -130,3 +130,12 @@ dl.kv dd{margin:0}
 .foot b{color:#fff;font-family:var(--serif);letter-spacing:.08em}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:50}
+
+/* language switch */
+.langsw{display:inline-flex;border:1px solid rgba(255,255,255,.35);border-radius:999px;overflow:hidden;flex:none}
+.langsw button{background:none;border:0;color:#e9e4d8;font:inherit;font-size:12.5px;padding:5px 10px;cursor:pointer;white-space:nowrap}
+.langsw button.on{background:#f3efe6;color:var(--green);font-weight:600;cursor:default}
+.top .langsw{margin-left:10px}
+.langsw .s{display:none}
+@media (max-width:1180px){.top .langsw{margin-left:auto}.top .nav{order:1}}
+@media (max-width:600px){.top .wrap{gap:8px}.top .langsw{order:0}.top .menu-btn{order:1;margin-left:0;padding:5px 10px}.top .nav{order:2}.langsw button{font-size:12px;padding:4px 9px}.langsw .l{display:none}.langsw .s{display:inline}}

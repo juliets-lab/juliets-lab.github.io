@@ -18,6 +18,7 @@
       '<button class="menu-btn" aria-expanded="false" aria-controls="nav">메뉴</button>'+
       '<nav class="nav" id="nav" aria-label="주 메뉴">'+MENU.map(function(m){
         return '<a href="'+m[0]+'"'+(m[0]===here?' class="on" aria-current="page"':'')+'>'+m[1]+'</a>';}).join('')+'</nav></div>';
+    if(window.I18N)h.querySelector('.wrap').appendChild(I18N.button('top'));
     document.body.insertBefore(h, document.body.firstChild);
     var b = h.querySelector('.menu-btn'), n = h.querySelector('.nav');
     b.onclick = function(){ var o = n.classList.toggle('open'); b.setAttribute('aria-expanded', o); };
@@ -96,7 +97,7 @@
     el.innerHTML = parts.map(function(p){
       var xs = list.filter(function(t){ return (t.part||'train')===p[0]; });
       if (!xs.length) return '';
-      return '<h3 style="margin:22px 0 4px">'+esc(p[1])+' <span class="small" style="font-weight:400;color:#6b7280">'+esc(p[2])+'</span></h3><div class="grid g3 fill">'+xs.map(card).join('')+'</div>';
+      return '<h3 style="margin:22px 0 4px">'+esc(p[1])+(window.I18N&&I18N.lang==='en'?'':' <span class="small" style="font-weight:400;color:#6b7280">'+esc(p[2])+'</span>')+'</h3><div class="grid g3 fill">'+xs.map(card).join('')+'</div>';
     }).join('');
   };
   window.renderTimeline = function(el){
