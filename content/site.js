@@ -90,6 +90,8 @@ window.LAB = {
       desc: '원문이 자동으로 스크롤되거나 차례로 나타나는 화면에서 문장구역을 연습합니다. 속도 조절과 준비 시간을 설정할 수 있습니다.' },
     { name: '전문용어 연습', cat: 'Terminology', url: 'https://juliets-lab.github.io/interpreting-tools/terms.html', status: 'Prototype', ver: '2026-11-29', since: '2026-11',
       desc: '원문을 넣으면 AI가 명사·동사·관용구를 골라 플래시카드를 만듭니다. 원어↔번역어 양방향 연습과 듣고 바로 말하기 순발력 연습을 할 수 있습니다. 휴대폰에서도 됩니다.' },
+    { name: '숫자 연습', cat: 'Numbers', url: 'https://juliets-lab.github.io/interpreting-tools/numbers.html', status: 'Prototype', ver: '2026-11-29', since: '2026-11',
+      desc: '퍼센트·원·엔·달러·위안 같은 단위, 소수점, 만·억·조 같은 큰 수가 섞인 숫자를 먼저 들려주고 잠시 뒤 답을 보여 줍니다. 휴대폰에서도 됩니다.' },
     { name: '쉐도잉', cat: 'Shadowing', status: '준비 중',
       desc: '원음을 따라 말하고, 원음과 내 발화의 억양(음높이) 곡선을 비교하며 빠뜨린 곳을 확인합니다.' },
     { name: '실시간 전사기', cat: 'Live Interpreting', url: 'https://juliets-lab.github.io/interpreting-tools/live-transcriber.html', status: 'Prototype', ver: '2026-11-26', since: '2026-11', pcOnly: true,
