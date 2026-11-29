@@ -70,6 +70,7 @@ h3{font-size:17px;margin:0 0 6px;color:var(--ink)}
 .grid{display:grid;gap:18px}
 .g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
 .g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g3.fill{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}
 .card p{margin:6px 0 0}
 .stat b{display:block;font:600 34px/1 var(--serif);color:var(--green)}

@@ -83,14 +83,21 @@
     opt = opt || {};
     var list = (L.tools||[]).filter(function(t){ return !opt.live || t.url; });
     if (opt.limit) list = list.slice(0, opt.limit);
-    el.innerHTML = '<div class="grid g3">'+list.map(function(t){
+    var card = function(t){
       var ready = !!t.url;
       return '<div class="card tool"><div class="cat">'+esc(t.cat)+'</div><h3 style="margin-top:4px">'+esc(t.name)+'</h3>'+
         '<div><span class="badge '+(ready?'proto':'wait')+'">'+esc(t.status)+'</span>'+(t.pcOnly?'<span class="badge wait">PC 전용</span>':'')+'</div>'+
         '<p class="small">'+esc(t.desc)+'</p>'+
         (ready?'<div class="meta">버전 '+esc(t.ver)+'</div>':'')+
         '<div class="go" style="margin-top:auto;padding-top:14px">'+(ready?'<a class="btn dark" href="'+esc(t.url)+'">체험하기 →</a>':'<span class="btn disabled">준비 중</span>')+'</div></div>';
-    }).join('')+'</div>';
+    };
+    if (!opt.grouped) { el.innerHTML = '<div class="grid g3">'+list.map(card).join('')+'</div>'; return; }
+    var parts = [['train','통역 연습 도구','Interpreter Training'],['cai','통역 보조 도구','Computer-Assisted Interpreting (CAI)']];
+    el.innerHTML = parts.map(function(p){
+      var xs = list.filter(function(t){ return (t.part||'train')===p[0]; });
+      if (!xs.length) return '';
+      return '<h3 style="margin:22px 0 4px">'+esc(p[1])+' <span class="small" style="font-weight:400;color:#6b7280">'+esc(p[2])+'</span></h3><div class="grid g3 fill">'+xs.map(card).join('')+'</div>';
+    }).join('');
   };
   window.renderTimeline = function(el){
     el.innerHTML = '<ol class="tl">'+(L.timeline||[]).map(function(t){

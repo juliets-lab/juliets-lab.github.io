@@ -94,7 +94,7 @@ window.LAB = {
       desc: '퍼센트·원·엔·달러·위안 같은 단위, 소수점, 만·억·조 같은 큰 수가 섞인 숫자를 먼저 들려주고 잠시 뒤 답을 보여 줍니다. 휴대폰에서도 됩니다.' },
     { name: '쉐도잉', cat: 'Shadowing', status: '준비 중',
       desc: '원음을 따라 말하고, 원음과 내 발화의 억양(음높이) 곡선을 비교하며 빠뜨린 곳을 확인합니다.' },
-    { name: '실시간 전사기', cat: 'Live Interpreting', url: 'https://juliets-lab.github.io/interpreting-tools/live-transcriber.html', status: 'Prototype', ver: '2026-11-26', since: '2026-11', pcOnly: true,
+    { name: '실시간 전사기', cat: 'CAI', part: 'cai', url: 'https://juliets-lab.github.io/interpreting-tools/live-transcriber.html', status: 'Prototype', ver: '2026-11-26', since: '2026-11', pcOnly: true,
       desc: '원음을 실시간으로 받아 적고 숫자·고유명사·용어를 강조합니다. 핵심어만 보기와 번역어 병기를 지원합니다. PC의 Chrome·Edge용입니다.' },
     { name: 'Teacher Studio', cat: 'Teacher Studio', status: '준비 중',
       desc: '교수자용 순차·동시통역 연습 자료 제작 도구입니다.' },
