@@ -82,11 +82,11 @@ window.LAB = {
   /* ---------- AI 도구 (AI Tools) ----------
      status: Prototype / Experimental / Beta / 준비 중 */
   tools: [
-    { name: '순차통역 자습', cat: 'Interpreter Training', url: 'https://juliets-lab.github.io/interpreting-tools/consecutive.html', status: 'Prototype', ver: '2026-11-27', since: '2026-11',
+    { name: '순차통역 자습', cat: 'Interpreter Training', url: 'https://juliets-lab.github.io/interpreting-tools/consecutive.html', status: 'Prototype', ver: '2026-11-29', since: '2026-11',
       desc: '음성 파일이나 붙여 넣은 원문(TTS)을 구간별로 듣고 통역합니다. 포즈·필러·반복을 표시하고 AI 내용 피드백을 제공합니다.' },
-    { name: '동시통역 자습', cat: 'Interpreter Training', url: 'https://juliets-lab.github.io/interpreting-tools/simultaneous.html', status: 'Prototype', ver: '2026-11-27', since: '2026-11',
+    { name: '동시통역 자습', cat: 'Interpreter Training', url: 'https://juliets-lab.github.io/interpreting-tools/simultaneous.html', status: 'Prototype', ver: '2026-11-29', since: '2026-11',
       desc: '원음을 들으며 동시통역하고 녹음합니다. 실시간 전사, 원문·통역 정렬, 포즈 분석, AI 피드백을 제공합니다.' },
-    { name: '문장구역 자습', cat: 'Sight Translation', url: 'https://juliets-lab.github.io/interpreting-tools/sight.html', status: 'Prototype', ver: '2026-11-27', since: '2026-11',
+    { name: '문장구역 자습', cat: 'Sight Translation', url: 'https://juliets-lab.github.io/interpreting-tools/sight.html', status: 'Prototype', ver: '2026-11-29', since: '2026-11',
       desc: '원문이 자동으로 스크롤되거나 차례로 나타나는 화면에서 문장구역을 연습합니다. 속도 조절과 준비 시간을 설정할 수 있습니다.' },
     { name: '전문용어 연습', cat: 'Terminology', url: 'https://juliets-lab.github.io/interpreting-tools/terms.html', status: 'Prototype', ver: '2026-11-29', since: '2026-11',
       desc: '원문을 넣으면 AI가 명사·동사·관용구를 골라 플래시카드를 만듭니다. 원어↔번역어 양방향 연습과 듣고 바로 말하기 순발력 연습을 할 수 있습니다. 휴대폰에서도 됩니다.' },
