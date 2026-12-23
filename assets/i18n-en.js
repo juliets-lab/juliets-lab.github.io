@@ -155,7 +155,7 @@ window.I18N_EN = {
 "PC 전용":"PC only",
 "원음을 실시간으로 받아 적고 숫자·고유명사·용어를 강조합니다. 핵심어만 보기와 번역어 병기를 지원합니다. PC의 Chrome·Edge용입니다.":"Transcribes the source speech live and highlights numbers, proper nouns and terms. Offers a key-items-only view and target-language equivalents. For Chrome or Edge on a PC.",
 "이용 · 인용 안내":"Terms of use · How to cite",
-"상업적 이용과 수정본 재배포는 허용하지 않습니다(CC BY-NC-ND 4.0).":"Commercial use and redistribution of modified versions are not permitted (CC BY-NC-ND 4.0).",
+"수업에서 쓰거나 학생·동료에게 공유하는 것은 자유롭게 하셔도 됩니다(출처 표시, 비영리). 다만 수정한 버전의 배포와 상업적 이용은 허용하지 않습니다(CC BY-NC-ND 4.0).":"You are welcome to use these tools in class and share them with students and colleagues (with attribution, non-commercially). Distributing modified versions and commercial use are not permitted (CC BY-NC-ND 4.0).",
 "연구용 인용은 다음과 같습니다.":"Please cite as follows in research.",
 "이주리애 (2026).":"Lee, J. (2026).",
 "JULIET'S LAB 통역 연습 및 보조 도구":"JULIET'S LAB Interpreting Practice and Assistance Tools",
